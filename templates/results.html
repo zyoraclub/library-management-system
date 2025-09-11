@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Search results{% endblock %}
+{% block content %}
+<h1>Results for "{{ keyword }}"</h1>
+{% if books %}
+  <ul class="books">
+  {% for b in books %}
+    <li><a href="/book/{{ b['id'] }}">{{ b['title'] }}</a> &mdash; {{ b['author'] }}</li>
+  {% endfor %}
+  </ul>
+{% else %}
+  <p>No books matched that search.</p>
+{% endif %}
+{% endblock %}

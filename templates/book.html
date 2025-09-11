@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ book['title'] }}{% endblock %}
+{% block content %}
+<h1>{{ book['title'] }}</h1>
+<dl>
+  <dt>Author</dt><dd>{{ book['author'] }}</dd>
+  <dt>ISBN</dt><dd>{{ book['isbn'] }}</dd>
+  <dt>Copies available</dt><dd>{{ book['available'] }}</dd>
+</dl>
+{% endblock %}
