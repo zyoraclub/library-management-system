@@ -63,6 +63,7 @@ routes cannot be reached by an ordinary logged-in student.
 - No email or SMS notification for upcoming due dates
 - Search covers title and author only, not subject or publisher
 - No pagination; results are capped at 50
+- Cover image upload planned but not built
 
 ## Future work
 
